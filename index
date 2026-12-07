@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 3 Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #174a7e;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Welcome to My Task 3 Website</h1>
+        <p>This website was created for my networking coursework.</p>
+        <p>It is hosted online using GitHub and Render.</p>
+        <p>My Mininet network uses three switches and two hosts.</p>
+        <h2>Network Testing</h2>
+        <p>Internet connectivity, DNS and HTTP access have been tested successfully.</p>
+    </div>
+
+</body>
+</html>
